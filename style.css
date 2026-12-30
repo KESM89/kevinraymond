@@ -176,32 +176,6 @@ hr.heavy {
 .blink { animation: blink 1s step-start infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 
-/* CONTACT FORM */
-.contact-table { border-collapse: collapse; width: 100%; max-width: 480px; }
-.contact-table td { padding: 6px 4px; font-size: 14px; vertical-align: top; }
-.contact-table td.label { width: 100px; font-weight: bold; padding-top: 8px; }
-.contact-table input[type="text"],
-.contact-table input[type="email"],
-.contact-table textarea {
-  font-family: "Times New Roman", Times, serif;
-  font-size: 14px;
-  border: 1px solid #999999;
-  padding: 4px;
-  width: 100%;
-  box-sizing: border-box;
-  background: #fafafa;
-}
-.contact-table textarea { height: 120px; resize: vertical; }
-.contact-table input[type="submit"] {
-  font-family: "Times New Roman", Times, serif;
-  font-size: 14px;
-  background: #f0f0f0;
-  border: 2px outset #999999;
-  padding: 4px 16px;
-  cursor: pointer;
-}
-.contact-table input[type="submit"]:hover { background: #e0e0e0; }
-
 /* LINKS PAGE */
 .links-section { margin-bottom: 22px; }
 .links-section h3 {
