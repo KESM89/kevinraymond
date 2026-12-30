@@ -122,14 +122,6 @@
       </div>
 
       <div class="widget">
-        <h3>Visitors</h3>
-        <div id="counter-wrap">
-          <div class="counter-digits" id="counter">000000</div><br>
-          <span style="font-size:11px;">You are visitor #<span id="visitor-num">1</span></span>
-        </div>
-      </div>
-
-      <div class="widget">
         <h3>Status</h3>
         <span class="blink">&#9679;</span> Online<br>
         <span style="font-size:12px; color:#555555;">Last updated: <!-- BUILD:LASTUPDATED -->December 30, 2026</span>
@@ -147,15 +139,6 @@
 
 </div><!-- /#outer -->
 <script type="text/javascript">
-  // Hit counter
-  (function () {
-    var base = 4217;
-    var count = parseInt(localStorage.getItem('krhits') || base, 10) + 1;
-    localStorage.setItem('krhits', count);
-    document.getElementById('visitor-num').textContent = count;
-    document.getElementById('counter').textContent = String(count).padStart(6, '0');
-  })();
-
   // Limit home page to 7 posts — hide the rest and show archive link
   (function () {
     var MAX = 7;
